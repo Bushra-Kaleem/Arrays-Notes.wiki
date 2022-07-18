@@ -10,3 +10,25 @@ Complexity: Time: O(n*m + n*m) Space:O(1).
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/77200627/179411416-50d02321-e7b3-4162-8eba-ca68f6901e12.png">
 ***
 
+2. Pascal’s Triangle
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/77200627/179449812-47d9f23a-615b-4ab7-979c-eb59e992fe44.png">
+Variations of question:
+i)Given a number print all the rows of the pascal's triangle: The first and last element of each row is 1. Rest of the elements are sum of the above two elements of previous row.
+Complexity: Time O(n*n), Space O(n*n)
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/77200627/179450155-623116c6-40f8-4436-ba61-f9a685cd8fa0.png">
+ii)Given the row and column number, find the element: We will use the formula nCr. If r is the row number and c is the column number then the element is (r-1)C(c-1).
+Complexity: Time O(n)-to compute the binomial coefficient, Space O(1)
+<img width="148" alt="image" src="https://user-images.githubusercontent.com/77200627/179450579-89bff89f-171a-4f7a-96bb-df8fca411df2.png">
+iii)Given the row number find the entire row of that Pascals triangle: We can find each element of the row using binomial coefficient formula, but the complexity be more. So using smarter way to calculate the element. nCr=n!/(r!(n-r)!) instead we can use: number of digits in denominator = r! =same number of digits in numerator for n! . Subsequently numerator of each next digit will be the numerator of previous*(one more term in n!) and one more term in denominator for r!.
+Complexity: Time O(n), Space O(n)
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/77200627/179452175-d60ed426-97d4-4e12-abbe-c60adc12dcb8.png">
+<img width="555" alt="image" src="https://user-images.githubusercontent.com/77200627/179452218-07348342-29a4-4cc9-ad7f-1b06eccc6564.png">
+***
+
+
+
+
+
+
+
+
